@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -124,7 +125,7 @@ window.speechSynthesis.speak(speech);
       <div className="flex gap-4 mb-6 items-center bg-gray-900 p-6 rounded-2xl shadow-2xl">
 
   <input
-    className="p-4 rounded text-black w-full border border-white"
+    className="p-4 rounded text-white bg-black w-full border border-white placeholder:text-gray-400"
     placeholder="Speak or type..."
     value={message}
     onChange={(e) => setMessage(e.target.value)}
