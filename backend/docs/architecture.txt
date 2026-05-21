@@ -1,0 +1,55 @@
+┌───────────────────────────────────────┐
+│            USER / PATIENT             │
+│                                       │
+│  Voice Input / Text Input             │
+└───────────────────────────────────────┘
+                    │
+                    ▼
+┌───────────────────────────────────────┐
+│           NEXT.JS FRONTEND            │
+│                                       │
+│ - React UI                            │
+│ - Language Selector                   │
+│ - Speech Recognition                  │
+│ - Speech Synthesis                    │
+│ - Axios API Calls                     │
+└───────────────────────────────────────┘
+                    │
+                    ▼
+┌───────────────────────────────────────┐
+│            FASTAPI BACKEND            │
+│                                       │
+│  /chat endpoint                       │
+│  Request Processing                   │
+│  Session Memory                       │
+└───────────────────────────────────────┘
+                    │
+                    ▼
+┌───────────────────────────────────────┐
+│             AI REASONING              │
+│                                       │
+│ - Groq LLM                            │
+│ - Intent Extraction                   │
+│ - Doctor Detection                    │
+│ - Date/Time Extraction                │
+│ - JSON Structured Output              │
+└───────────────────────────────────────┘
+                    │
+                    ▼
+┌───────────────────────────────────────┐
+│        APPOINTMENT ENGINE             │
+│                                       │
+│ - Slot Validation                     │
+│ - Conflict Detection                  │
+│ - Appointment Booking                 │
+│ - Availability Checking               │
+└───────────────────────────────────────┘
+                    │
+                    ▼
+┌───────────────────────────────────────┐
+│            RESPONSE LAYER             │
+│                                       │
+│ - Booking Confirmation                │
+│ - Voice Response                      │
+│ - Structured Frontend Display         │
+└───────────────────────────────────────┘
